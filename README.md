@@ -23,7 +23,7 @@ VTimer helps you monitor continuous computer usage and reminds you to take break
 | :---: | :---: |
 | ![Main Window](./VTimer/Doc/AppScr_01.png) | ![Settings](./VTimer/Doc/AppScr_02.png) |
 
-## Contact 
+### Contact 
 
 Author: Vit Vatkov   
 Email: [vivat-067@mail.ru](mailto:vivat-067@mail.ru)
