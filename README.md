@@ -6,6 +6,12 @@ A lightweight .NET timer application that tracks how long you’ve been sitting 
 
 VTimer helps you monitor continuous computer usage and reminds you to take breaks for better health. Built with C# and Windows Forms on .NET 10.
 
+## Tech Stack
+
+* **Language:** C#
+* **Framework:** .NET 10
+* **UI:** Windows Forms (WinForms)
+
 ## Features
 
 * Simple and intuitive interface
@@ -13,14 +19,9 @@ VTimer helps you monitor continuous computer usage and reminds you to take break
 * Low system resource usage
 * Quick start/stop timer
 
-## Tech Stack
-
-* **Language:** C#
-* **Framework:** .NET 10
-* **UI:** Windows Forms (WinForms)
-
-License
-GNU
+| Main Window | Settings |
+| :---: | :---: |
+| ![Main Window](./VTimer/Doc/AppScr_01.png) | ![Settings](./VTimer/Doc/AppScr_02.png) |
 
 ## Contact 
 
