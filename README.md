@@ -25,5 +25,5 @@ VTimer helps you monitor continuous computer usage and reminds you to take break
 
 ## Contact 
 
-Developer: Vit Vatkov   
+Author: Vit Vatkov   
 Email: [vivat-067@mail.ru](mailto:vivat-067@mail.ru)
